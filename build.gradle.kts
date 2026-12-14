@@ -12,6 +12,18 @@ repositories {
     maven {
         url = uri("https://maven.leafmc.one/snapshots/")
     }
+
+    maven {
+        url = uri("https://repo.papermc.io/repository/maven-public/")
+    }
+
+    maven {
+        url = uri("https://libraries.minecraft.net/")
+    }
+
+    maven {
+        url = uri("https://repo.md-5.net/content/repositories/releases/")
+    }
 }
 
 dependencies {
