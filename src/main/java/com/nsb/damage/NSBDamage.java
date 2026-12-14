@@ -8,8 +8,8 @@ import org.bukkit.entity.EnderCrystal;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.entity.Projectile;
-import org.bukkit.entity.TNTMinecart;
 import org.bukkit.entity.AbstractArrow;
+import org.bukkit.entity.minecart.ExplosiveMinecart;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockExplodeEvent;
@@ -24,7 +24,6 @@ import org.bukkit.inventory.ItemStack;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.UUID;
 
 public final class NSBDamage extends JavaPlugin implements Listener {
 
@@ -87,7 +86,7 @@ public final class NSBDamage extends JavaPlugin implements Listener {
 
             if (damager instanceof EnderCrystal) {
                 type = "crystal";
-            } else if (damager instanceof TNTMinecart) {
+            } else if (damager instanceof ExplosiveMinecart) {
                 type = "carttnt";
             } else if (damager instanceof Projectile) {
                 Projectile projectile = (Projectile) damager;
